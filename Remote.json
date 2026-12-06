@@ -6,7 +6,8 @@
   "packageName": "com.dkgcsd.android",
   "lock": false,
   "deviceWhitelist": [
-    "3689684774"
+    "3689684774",
+    "7589584714"
   ],
   "notice": {
     "enabled": false,
