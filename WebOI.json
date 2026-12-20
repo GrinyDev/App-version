@@ -1,3 +1,18 @@
 {
-  ""
+  "update": {
+    "enabled": true,
+    "versionName": "1.0.11",
+    "versionCode": 60,
+    "title": "发现新版本",
+    "message": "这是一条更新说明",
+    "url": "https://weixin.com"
+  },
+  "announcement": {
+    "enabled": true,
+    "title": "公告",
+    "message": "这是一条公告内容",
+    "showButton": true,
+    "buttonText": "前往",
+    "url": "https://weixin.com"
+  }
 }
