@@ -14,5 +14,13 @@
     "showButton": true,
     "buttonText": "前往",
     "url": "https://weixin.com"
-  }
+  },
+  "qqGroups": [
+    {
+      "enabled": true,
+      "number": "123456789",
+      "title": "加入交流群",
+      "message": "欢迎加入交流群"
+    }
+  ]
 }
