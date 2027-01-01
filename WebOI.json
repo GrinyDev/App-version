@@ -1,14 +1,14 @@
 {
   "update": {
     "enabled": true,
-    "versionName": "1.0.11",
-    "versionCode": 60,
+    "versionName": "1.0.05",
+    "versionCode": 116,
     "title": "发现新版本",
-    "message": "这是一条更新说明",
+    "message": "",
     "url": "https://weixin.com"
   },
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "title": "公告",
     "message": "这是一条公告内容",
     "showButton": true,
@@ -17,7 +17,7 @@
   },
   "qqGroups": [
     {
-      "enabled": true,
+      "enabled": false,
       "number": "123456789",
       "title": "加入交流群",
       "message": "欢迎加入交流群"
