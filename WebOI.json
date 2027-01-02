@@ -9,11 +9,11 @@
   },
   "announcement": {
     "enabled": true,
-    "title": "新年快乐",
-    "message": "有 问题/需求/建议 联系我🌚",
-    "showButton": false,
+    "title": "小小更新",
+    "message": "有 问题/需求/建议 联系我🌚，语法补全优化！",
+    "showButton": true,
     "buttonText": "前往",
-    "url": "https://weixin.com"
+    "url": "https://msdpy.lanzouy.com/i0yCA4ljh2hg"
   },
   "qqGroups": [
     {
