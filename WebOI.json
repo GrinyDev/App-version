@@ -8,10 +8,10 @@
     "url": "https://weixin.com"
   },
   "announcement": {
-    "enabled": false,
-    "title": "公告",
-    "message": "这是一条公告内容",
-    "showButton": true,
+    "enabled": true,
+    "title": "新年快乐",
+    "message": "有 问题/需求/建议 联系我🌚",
+    "showButton": false,
     "buttonText": "前往",
     "url": "https://weixin.com"
   },
